@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.rc-input-number {
+    input {
+        width: 100%;
+        outline: none;
+        border: 2px solid transparent;
+        padding: 3px;
+    }
+
+    input:focus {
+        border: 2px solid #eaeaea;
+        background-color: #fafafa;
+        border-radius: 4px;
+    }
+}
+
+.note-input {
+    width: 100%;
+    outline: none;
+    border: 2px solid transparent;
+    background-color: #fafafa;
+    padding: 3px;
+    padding-inline: 6px;
+    border-radius: 4px;
+
+    &:focus {
+        border: 2px solid #eaeaea;
+        background-color: #fafafa;
+        border-radius: 4px;
+    }
+}
